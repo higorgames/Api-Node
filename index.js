@@ -47,4 +47,3 @@ app.listen(porta, () => {
 app.listen(porta, () => {
     console.log('Servidor rodando na porta ' + porta);
 });*/ 
-
